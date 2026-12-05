@@ -8,7 +8,7 @@ public class SpringAiEx1Application {
 
 	public static void main(String[] args) {
 		SpringApplication.run(SpringAiEx1Application.class, args);
-        System.out.println("####### Welcome in Spring AI ######");
+        System.out.println("####### Welcome in Spring AI ######....");
 	}
 
 }
